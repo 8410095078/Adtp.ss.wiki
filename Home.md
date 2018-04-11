@@ -1,1 +1,1 @@
-Welcome to the Adtp.ss wiki!
+Miluji tě Markéto Kůlová Patrik Ondra
